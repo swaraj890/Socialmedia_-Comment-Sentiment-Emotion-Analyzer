@@ -5,6 +5,9 @@ web app that fetches YouTube video comments and classifies them into primary sen
 
 A **Streamlit-powered web app** that fetches YouTube video comments and classifies them into **primary sentiments** (Positive, Negative, Neutral) along with **secondary emotions** (Joy, Anger, Love, Sadness, etc.).  
 
+# DEMO 
+https://drive.google.com/file/d/1jYaKWrNo5KEZz8J35bkOqMqej44BJeO_/view?usp=sharing
+
 The app uses a **trained ML model (TF-IDF + Classifier)** with pre-saved artifacts (`sentiment_model.pkl`, `tfidf_vectorizer.pkl`, `label_encoder.pkl`) and supports both **real YouTube comments** and **sample comments** (for offline mode).  
 
 ---
